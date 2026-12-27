@@ -1,7 +1,7 @@
 
 package day02;
 
-public class VariablesDemo {
+public class Variables {
 
     public static void main(String[] args) {
 
